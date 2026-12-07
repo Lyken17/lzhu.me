@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 452" width="640" height="452" font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+<rect width="640" height="452" fill="#fff"/>
+<rect x="66" y="12" width="12" height="14" rx="2" fill="#1a233d"/>
+<text x="84" y="24" font-size="13" fill="#333">Lab exp models</text>
+<rect x="216" y="12" width="12" height="14" rx="2" fill="#5a8f00"/>
+<text x="234" y="24" font-size="13" fill="#333">Largest open-weight model</text>
+<text x="628" y="24" font-size="11" fill="#999" text-anchor="end">Parameters (log scale)</text>
+<line x1="66" x2="628" y1="380" y2="380" stroke="#1a233d" stroke-width="1.6"/>
+<text x="58" y="384" font-size="11" font-weight="600" fill="#1a233d" text-anchor="end">10M</text>
+<line x1="66" x2="628" y1="340" y2="340" stroke="#c9ced6" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="58" y="344" font-size="11" font-weight="600" fill="#1a233d" text-anchor="end">100M</text>
+<line x1="66" x2="628" y1="300" y2="300" stroke="#c9ced6" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="58" y="304" font-size="11" font-weight="600" fill="#1a233d" text-anchor="end">1B</text>
+<line x1="66" x2="628" y1="260" y2="260" stroke="#c9ced6" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="58" y="264" font-size="11" font-weight="600" fill="#1a233d" text-anchor="end">10B</text>
+<line x1="66" x2="628" y1="220" y2="220" stroke="#c9ced6" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="58" y="224" font-size="11" font-weight="600" fill="#1a233d" text-anchor="end">100B</text>
+<line x1="66" x2="628" y1="180" y2="180" stroke="#c9ced6" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="58" y="184" font-size="11" font-weight="600" fill="#1a233d" text-anchor="end">1T</text>
+<line x1="66" x2="628" y1="140" y2="140" stroke="#c9ced6" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="58" y="144" font-size="11" font-weight="600" fill="#1a233d" text-anchor="end">10T</text>
+<line x1="66" x2="628" y1="100" y2="100" stroke="#d0302f" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="58" y="105" font-size="14" font-weight="900" fill="#d0302f" text-anchor="end">100T</text>
+<line x1="66" x2="628" y1="60" y2="60" stroke="#c9ced6" stroke-width="0.8" stroke-dasharray="3 3"/>
+<text x="58" y="64" font-size="11" font-weight="600" fill="#1a233d" text-anchor="end">1000T</text>
+<g transform="translate(100 196) rotate(-21.1)" opacity=".9">
+<path d="M0,-11 H210 V-18 L234,0 L210,18 V11 H0 Z" fill="#e5243b"/>
+<text x="105" y="5" font-size="15" font-weight="800" fill="#fff" text-anchor="middle" letter-spacing="1">Scaling</text></g>
+<path d="M80.33333333333334,380 V370.95880017344075 Q80.33333333333334,367.95880017344075 83.33333333333334,367.95880017344075 H107.33333333333334 Q110.33333333333334,367.95880017344075 110.33333333333334,370.95880017344075 V380 Z" fill="#1a233d"/>
+<path d="M115.33333333333334,380 V304.2606820578426 Q115.33333333333334,301.2606820578426 118.33333333333334,301.2606820578426 H142.33333333333334 Q145.33333333333334,301.2606820578426 145.33333333333334,304.2606820578426 V380 Z" fill="#5a8f00"/>
+<path d="M174.0,380 V323.9151498112135 Q174.0,320.9151498112135 177.0,320.9151498112135 H201.0 Q204.0,320.9151498112135 204.0,323.9151498112135 V380 Z" fill="#1a233d"/>
+<path d="M209.0,380 V230.21824257832523 Q209.0,227.21824257832523 212.0,227.21824257832523 H236.0 Q239.0,227.21824257832523 239.0,230.21824257832523 V380 Z" fill="#5a8f00"/>
+<path d="M267.6666666666667,380 V283.9151498112135 Q267.6666666666667,280.9151498112135 270.6666666666667,280.9151498112135 H294.6666666666667 Q297.6666666666667,280.9151498112135 297.6666666666667,283.9151498112135 V380 Z" fill="#1a233d"/>
+<path d="M302.6666666666667,380 V198.70179907141323 Q302.6666666666667,195.70179907141323 305.6666666666667,195.70179907141323 H329.6666666666667 Q332.6666666666667,195.70179907141323 332.6666666666667,198.70179907141323 V380 Z" fill="#5a8f00"/>
+<path d="M361.33333333333337,380 V245.7454494336405 Q361.33333333333337,242.7454494336405 364.33333333333337,242.7454494336405 H388.33333333333337 Q391.33333333333337,242.7454494336405 391.33333333333337,245.7454494336405 V380 Z" fill="#1a233d"/>
+<path d="M396.33333333333337,380 V165.11367874631122 Q396.33333333333337,162.11367874631122 399.33333333333337,162.11367874631122 H423.33333333333337 Q426.33333333333337,162.11367874631122 426.33333333333337,165.11367874631122 V380 Z" fill="#5a8f00"/>
+<path d="M455.0,380 V199.25944240488448 H485.0 V380" fill="none" stroke="#1a233d" stroke-width="1.6" stroke-dasharray="5 4"/>
+<path d="M490.0,380 V109.46288025748254 H520.0 V380" fill="none" stroke="#5a8f00" stroke-width="1.6" stroke-dasharray="5 4"/>
+<path d="M548.6666666666667,380 V157.7478999693085 H578.6666666666667 V380" fill="none" stroke="#1a233d" stroke-width="1.6" stroke-dasharray="5 4"/>
+<path d="M583.6666666666667,380 V64.3162158923808 H613.6666666666667 V380" fill="none" stroke="#5a8f00" stroke-width="1.6" stroke-dasharray="5 4"/>
+<line x1="95.3" y1="365.5" x2="376.3" y2="240.8" stroke="#1a233d" stroke-width="2" opacity=".85"/>
+<line x1="376.3" y1="240.8" x2="563.7" y2="157.7" stroke="#1a233d" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="470.0" cy="199.3" r="4" fill="#fff" stroke="#1a233d" stroke-width="2"/>
+<circle cx="563.7" cy="157.7" r="4" fill="#fff" stroke="#1a233d" stroke-width="2"/>
+<line x1="130.3" y1="288.9" x2="411.3" y2="154.2" stroke="#5a8f00" stroke-width="2" opacity=".85"/>
+<line x1="411.3" y1="154.2" x2="598.7" y2="64.4" stroke="#5a8f00" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="505.0" cy="109.5" r="4" fill="#fff" stroke="#5a8f00" stroke-width="2"/>
+<circle cx="598.7" cy="64.3" r="4" fill="#fff" stroke="#5a8f00" stroke-width="2"/>
+<text x="95.3" y="361.0" font-size="11.5" font-weight="800" fill="#1a233d" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">~20M</text>
+<text x="130.3" y="294.3" font-size="11.5" font-weight="900" fill="#5a8f00" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">~0.9B</text>
+<text x="189.0" y="313.9" font-size="11.5" font-weight="800" fill="#1a233d" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">~300M</text>
+<text x="224.0" y="220.2" font-size="11.5" font-weight="900" fill="#5a8f00" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">66B</text>
+<text x="282.7" y="273.9" font-size="11.5" font-weight="800" fill="#1a233d" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">~3B</text>
+<text x="317.7" y="188.7" font-size="11.5" font-weight="900" fill="#5a8f00" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">405B</text>
+<text x="376.3" y="235.7" font-size="11.5" font-weight="800" fill="#1a233d" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">27B</text>
+<text x="411.3" y="155.1" font-size="11.5" font-weight="900" fill="#5a8f00" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">2.8T</text>
+<text x="470.0" y="192.3" font-size="11.5" font-weight="800" fill="#1a233d" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">~330B?</text>
+<text x="505.0" y="102.5" font-size="11.5" font-weight="900" fill="#5a8f00" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">~58T?</text>
+<text x="563.7" y="150.7" font-size="11.5" font-weight="800" fill="#1a233d" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">~4T?</text>
+<text x="598.7" y="55.3" font-size="13" font-weight="900" fill="#d0302f" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">>100T</text>
+<text x="441.2" y="241.0" font-size="11.5" font-weight="800" fill="#1a233d" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">×11 / 2 yr</text>
+<text x="444.2" y="123.8" font-size="11.5" font-weight="800" fill="#5a8f00" text-anchor="middle" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">×13 / 2 yr</text>
+<text x="112.8" y="398" font-size="13" font-weight="700" fill="#111" text-anchor="middle">2020</text>
+<text x="112.8" y="414" font-size="10" fill="#1a233d" text-anchor="middle">MobileNetV3</text>
+<text x="112.8" y="428" font-size="10" fill="#5a8f00" text-anchor="middle">BiT-M R152x4</text>
+<text x="206.5" y="398" font-size="13" font-weight="700" fill="#111" text-anchor="middle">2022</text>
+<text x="206.5" y="414" font-size="10" fill="#1a233d" text-anchor="middle">BERT-Large</text>
+<text x="206.5" y="428" font-size="10" fill="#5a8f00" text-anchor="middle">OPT-66B</text>
+<text x="300.2" y="398" font-size="13" font-weight="700" fill="#111" text-anchor="middle">2024</text>
+<text x="300.2" y="414" font-size="10" fill="#1a233d" text-anchor="middle">Llama 1–3B</text>
+<text x="300.2" y="428" font-size="10" fill="#5a8f00" text-anchor="middle">Llama 3.1</text>
+<text x="393.8" y="398" font-size="13" font-weight="700" fill="#111" text-anchor="middle">2026</text>
+<text x="393.8" y="414" font-size="10" fill="#1a233d" text-anchor="middle">Qwen3.8-27B</text>
+<text x="393.8" y="428" font-size="10" fill="#5a8f00" text-anchor="middle">Kimi-K3</text>
+<text x="487.5" y="398" font-size="13" font-weight="700" fill="#111" text-anchor="middle">2028</text>
+<text x="487.5" y="414" font-size="10" fill="#999" text-anchor="middle">trend</text>
+<text x="581.2" y="398" font-size="13" font-weight="700" fill="#111" text-anchor="middle">2030</text>
+<text x="581.2" y="414" font-size="10" fill="#999" text-anchor="middle">trend</text>
+</svg>

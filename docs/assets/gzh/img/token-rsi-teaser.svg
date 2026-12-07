@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3000" height="1175" viewBox="0 0 1200 470" font-family="'NVIDIA Sans', Arial, Helvetica, sans-serif">
+<title>Token RSI: wishes for more wishes, tokens for more tokens</title>
+<!-- Drawn for the talk in the style of the KDA teaser (KDA_MLSys27_paper/svgs/teaser.svg).
+     Numbers: KDA paper (in submission) Fig. 6-8, Table 1, Sec. 4.2, App. C/F. -->
+<defs>
+  <g id="coin">
+    <circle r="15" fill="#1F6FB5" stroke="#0B3D6B" stroke-width="1.5"/>
+    <circle r="10" fill="none" stroke="#A9CBEA" stroke-width="1.2"/>
+    <text x="-3.8" y="4.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">$</text>
+    <text x="3.8" y="4.5" font-size="12.5" font-weight="700" font-style="italic" fill="#FFFFFF" text-anchor="middle">T</text>
+  </g>
+  <marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#76B900"/></marker>
+</defs>
+
+<!-- ============ 1: spend tokens ============ -->
+<rect x="10" y="50" width="268" height="262" rx="14" fill="#F2F7FC" stroke="#C9DDF0" stroke-width="1.2"/>
+<rect x="24" y="36" width="160" height="28" rx="6" fill="#E4F2C7" stroke="#76B900" stroke-width="1.5"/>
+<circle cx="42" cy="50" r="9" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="42" y="54.5" font-size="13" font-weight="700" text-anchor="middle">1</text>
+<text x="60" y="56" font-size="17" font-weight="700">Spend Tokens</text>
+<use href="#coin" x="114" y="128"/><use href="#coin" x="144" y="128"/><use href="#coin" x="174" y="128"/>
+<use href="#coin" x="129" y="108"/><use href="#coin" x="159" y="108"/><use href="#coin" x="144" y="88"/>
+<text x="144" y="176" font-size="16" font-weight="700" fill="#1A1A1A" text-anchor="middle">open &amp; frontier models</text>
+<text x="144" y="206" font-size="15" fill="#50595A" text-anchor="middle">one GPU, 12–24 h per kernel</text>
+<line x1="34" y1="224" x2="254" y2="224" stroke="#C9DDF0" stroke-width="1.2"/>
+<text x="144" y="256" font-size="26" font-weight="700" fill="#1F6FB5" text-anchor="middle">≈ 3M</text>
+<text x="144" y="282" font-size="15" fill="#50595A" text-anchor="middle">output tokens per kernel task</text>
+
+<!-- ============ 2: agent loop ============ -->
+<rect x="314" y="50" width="268" height="262" rx="14" fill="#FFFFFF" stroke="#76B900" stroke-width="1.5" stroke-dasharray="6 4"/>
+<rect x="328" y="36" width="190" height="28" rx="6" fill="#E4F2C7" stroke="#76B900" stroke-width="1.5"/>
+<circle cx="346" cy="50" r="9" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="346" y="54.5" font-size="13" font-weight="700" text-anchor="middle">2</text>
+<text x="364" y="56" font-size="17" font-weight="700">KDA Agent Loop</text>
+<g fill="none" transform="translate(-297 2)">
+  <path d="M745 103 C755 89 775 89 775 103 C775 117 755 117 745 103 C735 89 715 89 715 103 C715 117 735 117 745 103 Z" stroke="#0B3D6B" stroke-width="9"/>
+  <path d="M745 103 C755 89 775 89 775 103 C775 117 755 117 745 103" stroke="#A9CBEA" stroke-width="4.5"/>
+  <path d="M745 103 C735 89 715 89 715 103 C715 117 735 117 745 103" stroke="#5B9BD5" stroke-width="4.5"/>
+  <path d="M728.16 113.39 C733.98 112.76 740.50 109.30 745.00 103.00 C749.50 96.70 756.03 93.24 761.84 92.61" stroke="#0B3D6B" stroke-width="9"/>
+  <path d="M728.16 113.39 C733.98 112.76 740.50 109.30 745.00 103.00" stroke="#5B9BD5" stroke-width="4.5"/>
+  <path d="M745.00 103.00 C749.50 96.70 756.03 93.24 761.84 92.61" stroke="#A9CBEA" stroke-width="4.5"/>
+</g>
+<text x="448" y="150" font-size="16" font-weight="700" fill="#1A1A1A" text-anchor="middle">Humanize workflow</text>
+<text x="448" y="170" font-size="14" fill="#50595A" text-anchor="middle">Ralph / Flame Chase</text>
+<rect x="334" y="186" width="228" height="34" rx="8" fill="#F0F0F0" stroke="#8A8B8C" stroke-width="1"/>
+<text x="448" y="208" font-size="14" fill="#1A1A1A" text-anchor="middle">isolated judge · held-out inputs</text>
+<rect x="334" y="232" width="228" height="62" rx="8" fill="#EEF6DD" stroke="#76B900" stroke-width="1.2"/>
+<g stroke="#1A1A1A" stroke-width="1.5" stroke-linejoin="round" fill="#FFFFFF" transform="translate(-551 160) scale(1)">
+  <path d="M920 96 Q910 90 900 93 V111 Q910 108 920 114 Z"/><path d="M920 96 Q930 90 940 93 V111 Q930 108 920 114 Z"/>
+</g>
+<text x="400" y="257" font-size="14" font-weight="700" fill="#1A1A1A">KernelWiki &amp; skills</text>
+<text x="400" y="279" font-size="13" fill="#4C8000">learn from every run</text>
+
+<!-- ============ 3: faster kernels ============ -->
+<rect x="618" y="50" width="268" height="262" rx="14" fill="#F6F7FA" stroke="#E2E5ED" stroke-width="1.2"/>
+<rect x="632" y="36" width="170" height="28" rx="6" fill="#E4F2C7" stroke="#76B900" stroke-width="1.5"/>
+<circle cx="650" cy="50" r="9" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="650" y="54.5" font-size="13" font-weight="700" text-anchor="middle">3</text>
+<text x="668" y="56" font-size="17" font-weight="700">Faster Kernels</text>
+<g transform="translate(752 112)">
+  <rect x="-30" y="-30" width="60" height="60" rx="6" fill="#1A1A1A"/>
+  <rect x="-16" y="-16" width="32" height="32" rx="3" fill="#76B900"/>
+  <g stroke="#1A1A1A" stroke-width="4">
+    <line x1="-18" y1="-30" x2="-18" y2="-38"/><line x1="-6" y1="-30" x2="-6" y2="-38"/><line x1="6" y1="-30" x2="6" y2="-38"/><line x1="18" y1="-30" x2="18" y2="-38"/>
+    <line x1="-18" y1="30" x2="-18" y2="38"/><line x1="-6" y1="30" x2="-6" y2="38"/><line x1="6" y1="30" x2="6" y2="38"/><line x1="18" y1="30" x2="18" y2="38"/>
+  </g>
+</g>
+<text x="752" y="176" font-size="16" font-weight="700" fill="#1A1A1A" text-anchor="middle">Kimi Delta Attn <tspan fill="#4C8000">2.96×</tspan></text>
+<text x="752" y="200" font-size="16" font-weight="700" fill="#1A1A1A" text-anchor="middle">MLA decode <tspan fill="#4C8000">5.18×</tspan></text>
+<text x="752" y="220" font-size="13" fill="#50595A" text-anchor="middle">B300, vs FlashKDA / SGLang</text>
+<line x1="638" y1="232" x2="866" y2="232" stroke="#E2E5ED" stroke-width="1.2"/>
+<text x="752" y="264" font-size="26" font-weight="700" fill="#1A1A1A" text-anchor="middle">65 PRs</text>
+<text x="752" y="288" font-size="14" fill="#50595A" text-anchor="middle">62 merged in SGLang, FlashInfer, …</text>
+
+<!-- ============ 4: faster serving ============ -->
+<rect x="922" y="50" width="268" height="262" rx="14" fill="#F6F7FA" stroke="#E2E5ED" stroke-width="1.2"/>
+<rect x="936" y="36" width="176" height="28" rx="6" fill="#E4F2C7" stroke="#76B900" stroke-width="1.5"/>
+<circle cx="954" cy="50" r="9" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="954" y="54.5" font-size="13" font-weight="700" text-anchor="middle">4</text>
+<text x="972" y="56" font-size="17" font-weight="700">Faster Serving</text>
+<g transform="translate(1056 128)">
+  <path d="M-42 0 A42 42 0 0 1 42 0" fill="none" stroke="#E2E5ED" stroke-width="10"/>
+  <path d="M-42 0 A42 42 0 0 1 30 -29" fill="none" stroke="#76B900" stroke-width="10"/>
+  <line x1="0" y1="0" x2="26" y2="-26" stroke="#1A1A1A" stroke-width="4" stroke-linecap="round"/>
+  <circle r="6" fill="#1A1A1A"/>
+</g>
+<text x="1056" y="166" font-size="14" fill="#50595A" text-anchor="middle">on real coding-agent traffic (AgentX)</text>
+<text x="1056" y="196" font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle">Kimi-K3 <tspan fill="#4C8000">151.7 → 207.6</tspan></text>
+<text x="1056" y="214" font-size="13" fill="#50595A" text-anchor="middle">tok/s/user</text>
+<text x="1056" y="244" font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle">DeepSeek, GLM <tspan fill="#4C8000">1.11–1.23×</tspan></text>
+<text x="1056" y="274" font-size="15" font-weight="700" fill="#1A1A1A" text-anchor="middle">Qwen3.8-27B <tspan fill="#4C8000">2.08×</tspan></text>
+<text x="1056" y="292" font-size="13" fill="#50595A" text-anchor="middle">on one RTX 5090</text>
+
+<!-- forward arrows -->
+<line x1="281" y1="181" x2="309" y2="181" stroke="#76B900" stroke-width="3" marker-end="url(#g)"/>
+<line x1="585" y1="181" x2="613" y2="181" stroke="#76B900" stroke-width="3" marker-end="url(#g)"/>
+<line x1="889" y1="181" x2="917" y2="181" stroke="#76B900" stroke-width="3" marker-end="url(#g)"/>
+
+<!-- return loop: more tokens buy the next round -->
+<path d="M1056 314 V352 H144 V318" fill="none" stroke="#76B900" stroke-width="3" stroke-dasharray="8 5" marker-end="url(#g)"/>
+<rect x="356" y="336" width="488" height="32" rx="16" fill="#FFFFFF" stroke="#76B900" stroke-width="1.5"/>
+<use href="#coin" transform="translate(378 352) scale(0.6)"/><use href="#coin" transform="translate(394 352) scale(0.6)"/>
+<text x="612" y="358" font-size="16" font-weight="700" fill="#4C8000" text-anchor="middle">more, cheaper tokens buy the next round</text>
+
+<!-- ============ Banner ============ -->
+<rect x="10" y="390" width="1180" height="68" rx="10" fill="#E4F2C7" stroke="#76B900" stroke-width="1.5"/>
+<text x="600" y="418" font-size="21" font-weight="700" fill="#000" text-anchor="middle">Token RSI: wishes for more wishes, tokens for more tokens</text>
+<text x="600" y="444" font-size="15" fill="#1A1A1A" text-anchor="middle">The same open models (DeepSeek, Kimi, GLM) run KDA <tspan font-weight="700">and</tspan> get faster: open models’ tokens optimize open models’ kernels</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+<rect width="640" height="420" fill="#fff"/>
+<rect x="16" y="14" width="300" height="158" rx="12" fill="#f4faea" stroke="#76b900" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="30" y="32" font-size="12" font-weight="700" fill="#4c8000">↑ From kernels, upside</text>
+<rect x="40" y="42" width="252" height="30" rx="7" fill="#e4f3cc" stroke="#76b900" stroke-width="1.2"/>
+<text x="166.0" y="62" font-size="14" font-weight="700" fill="#111" text-anchor="middle">Scheduling</text>
+<text x="166.0" y="86" font-size="12" fill="#4c8000" text-anchor="middle">▲</text>
+<rect x="40" y="88" width="252" height="30" rx="7" fill="#e4f3cc" stroke="#76b900" stroke-width="1.2"/>
+<text x="166.0" y="108" font-size="14" font-weight="700" fill="#111" text-anchor="middle">Serving engine</text>
+<text x="166.0" y="132" font-size="12" fill="#4c8000" text-anchor="middle">▲</text>
+<rect x="40" y="134" width="252" height="30" rx="7" fill="#e4f3cc" stroke="#76b900" stroke-width="1.2"/>
+<text x="166.0" y="154" font-size="14" font-weight="700" fill="#111" text-anchor="middle">Quantization</text>
+<text x="166.0" y="186" font-size="12" fill="#4c8000" text-anchor="middle">▲</text>
+<rect x="24" y="190" width="284" height="44" rx="9" fill="#1a233d"/>
+<text x="166.0" y="218" font-size="17" font-weight="800" fill="#fff" text-anchor="middle">GPU Kernels <tspan font-size="12" font-weight="600" fill="#76b900">where KDA starts</tspan></text>
+<text x="166.0" y="248" font-size="12" fill="#6b7280" text-anchor="middle">▼</text>
+<rect x="16" y="252" width="300" height="158" rx="12" fill="#f4f5f7" stroke="#b8bec8" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="30" y="270" font-size="12" font-weight="700" fill="#6b7280">↓ From kernels, downside</text>
+<rect x="40" y="280" width="252" height="30" rx="7" fill="#e9ebef" stroke="#b8bec8" stroke-width="1.2"/>
+<text x="166.0" y="300" font-size="14" font-weight="700" fill="#111" text-anchor="middle">PTX / SASS</text>
+<text x="166.0" y="324" font-size="12" fill="#6b7280" text-anchor="middle">▼</text>
+<rect x="40" y="326" width="252" height="30" rx="7" fill="#e9ebef" stroke="#b8bec8" stroke-width="1.2"/>
+<text x="166.0" y="346" font-size="14" font-weight="700" fill="#111" text-anchor="middle">RTL</text>
+<text x="166.0" y="370" font-size="12" fill="#6b7280" text-anchor="middle">▼</text>
+<rect x="40" y="372" width="252" height="30" rx="7" fill="#e9ebef" stroke="#b8bec8" stroke-width="1.2"/>
+<text x="166.0" y="392" font-size="14" font-weight="700" fill="#111" text-anchor="middle">Chip</text>
+<rect x="334" y="40" width="290" height="92" rx="10" fill="#f4faea" stroke="#76b900" stroke-width="1.2"/>
+<text x="348" y="66" font-size="14" font-weight="500" fill="#111" text-anchor="start">All optimized (even <tspan font-weight="800">redesigned</tspan>)</text>
+<text x="348" y="87" font-size="14" font-weight="500" fill="#111" text-anchor="start">with <tspan font-weight="800" fill="#4c8000">token maxing</tspan> to squeeze</text>
+<text x="348" y="108" font-size="14" font-weight="500" fill="#111" text-anchor="start">out every possible performance</text>
+<rect x="334" y="150" width="290" height="72" rx="10" fill="#f7f7f9" stroke="#d5d9e0" stroke-width="1.2"/>
+<text x="348" y="176" font-size="12.5" font-weight="500" fill="#111" text-anchor="start">If one person can write <tspan font-weight="800">16M lines</tspan></text>
+<text x="348" y="197" font-size="12.5" font-weight="500" fill="#111" text-anchor="start">of code a month, <tspan font-weight="800">any refactor</tspan> will succeed</text>
+<rect x="334" y="240" width="290" height="46" rx="10" fill="#fdecee" stroke="#d0302f" stroke-width="1.2"/>
+<text x="479.0" y="266" font-size="15" font-weight="800" fill="#d0302f" text-anchor="middle">✗ Remove all “human” slops</text>
+<text x="479.0" y="332" font-size="17" font-weight="800" fill="#1a233d" text-anchor="middle">The new era of engineering</text>
+</svg>

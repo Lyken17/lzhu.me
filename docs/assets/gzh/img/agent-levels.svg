@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 470" width="640" height="470" font-family="-apple-system, 'PingFang SC', 'Helvetica Neue', Arial, sans-serif">
+<rect width="640" height="470" fill="#fff"/>
+<rect x="12" y="14" width="196" height="112" rx="10" fill="#f4f5f7" stroke="#cfd4dc" stroke-width="1"/>
+<text x="110.0" y="42" font-size="17" font-weight="800" fill="#1a233d" text-anchor="middle">Model level</text>
+<text x="110.0" y="63" font-size="12.5" fill="#333" text-anchor="middle">a single API call</text>
+<text x="110.0" y="84" font-size="13" font-weight="800" fill="#d0302f" text-anchor="middle">(1–10 mins)</text>
+<text x="110.0" y="104" font-size="11" fill="#6b7280" text-anchor="middle">no environment, no feedback</text>
+<path d="M210,70 L220,70 M215,65 L220,70 L215,75" stroke="#6b7280" stroke-width="1.6" fill="none"/>
+<rect x="12" y="140" width="196" height="236" rx="8" fill="#1e2433"/>
+<text x="22" y="164" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#e5e7eb" xml:space="preserve">response = client.responses</text>
+<text x="22" y="186" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#e5e7eb" xml:space="preserve">  .create(</text>
+<text x="22" y="208" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#a5d6a7" xml:space="preserve">  model="gpt-6.2-astra",</text>
+<text x="22" y="230" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#a5d6a7" xml:space="preserve">  input="Profile FP8MoE and</text>
+<text x="22" y="252" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#a5d6a7" xml:space="preserve">    improve the impl.")</text>
+<text x="22" y="274" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#e5e7eb" xml:space="preserve"></text>
+<text x="22" y="296" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#8b93a7" xml:space="preserve"># one shot: no tools,</text>
+<text x="22" y="318" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#8b93a7" xml:space="preserve"># no feedback</text>
+<rect x="222" y="14" width="196" height="112" rx="10" fill="#f4f5f7" stroke="#cfd4dc" stroke-width="1"/>
+<text x="320.0" y="42" font-size="17" font-weight="800" fill="#1a233d" text-anchor="middle">Tool level</text>
+<text x="320.0" y="63" font-size="12.5" fill="#333" text-anchor="middle">one CLI agent session</text>
+<text x="320.0" y="84" font-size="13" font-weight="800" fill="#d0302f" text-anchor="middle">(30 mins – hours)</text>
+<text x="320.0" y="104" font-size="11" fill="#6b7280" text-anchor="middle">real environment, but the</text>
+<text x="320.0" y="118" font-size="11" fill="#6b7280" text-anchor="middle">agent judges itself</text>
+<path d="M420,70 L430,70 M425,65 L430,70 L425,75" stroke="#6b7280" stroke-width="1.6" fill="none"/>
+<rect x="222" y="140" width="196" height="236" rx="8" fill="#1e2433"/>
+<text x="232" y="164" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#e5e7eb" xml:space="preserve">&gt;_ OpenAI Codex</text>
+<text x="232" y="186" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#e5e7eb" xml:space="preserve">│ permissions: YOLO mode</text>
+<text x="232" y="208" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#e5e7eb" xml:space="preserve"></text>
+<text x="232" y="230" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#e5e7eb" xml:space="preserve">› Profile FP8MoE</text>
+<text x="232" y="252" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#a5d6a7" xml:space="preserve">  @fp8_moe.py and improve</text>
+<text x="232" y="274" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#e5e7eb" xml:space="preserve">  the implementation</text>
+<text x="232" y="296" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#e5e7eb" xml:space="preserve"></text>
+<text x="232" y="318" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#8b93a7" xml:space="preserve"># the agent decides</text>
+<text x="232" y="340" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#8b93a7" xml:space="preserve"># when it is done</text>
+<rect x="432" y="14" width="196" height="112" rx="10" fill="#eef7dd" stroke="#76b900" stroke-width="2"/>
+<text x="530.0" y="42" font-size="17" font-weight="800" fill="#1a233d" text-anchor="middle">Flow level</text>
+<text x="530.0" y="63" font-size="12.5" fill="#333" text-anchor="middle">many coordinated sessions</text>
+<text x="530.0" y="84" font-size="13" font-weight="800" fill="#d0302f" text-anchor="middle">(days – weeks)</text>
+<text x="530.0" y="104" font-size="11" fill="#6b7280" text-anchor="middle">plan → build → independent</text>
+<text x="530.0" y="118" font-size="11" fill="#6b7280" text-anchor="middle">review, repeated</text>
+<rect x="432" y="140" width="196" height="236" rx="8" fill="#1e2433"/>
+<text x="442" y="164" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#9ecbff" xml:space="preserve">› /humanize:gen-plan \</text>
+<text x="442" y="186" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#e5e7eb" xml:space="preserve">    --input draft.md \</text>
+<text x="442" y="208" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#e5e7eb" xml:space="preserve">    --output docs/plan.md</text>
+<text x="442" y="230" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#9ecbff" xml:space="preserve">› /humanize:refine-plan \</text>
+<text x="442" y="252" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#e5e7eb" xml:space="preserve">    --input docs/plan.md</text>
+<text x="442" y="274" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#9ecbff" xml:space="preserve">› /humanize:start-rlcr-loop</text>
+<text x="442" y="296" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#e5e7eb" xml:space="preserve">    docs/plan.md</text>
+<text x="442" y="318" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#8b93a7" xml:space="preserve"># a reviewer decides</text>
+<text x="442" y="340" font-size="10.5" font-family="'SF Mono', Menlo, Consolas, monospace" fill="#8b93a7" xml:space="preserve"># when it is done</text>
+<rect x="12" y="392" width="616" height="58" rx="10" fill="#eef7dd" stroke="#76b900" stroke-width="1.5"/>
+<text x="320.0" y="418" font-size="14" fill="#1a233d" text-anchor="middle">Same model; what wraps it decides how long it can work and who judges the result</text>
+<text x="320.0" y="438" font-size="13" fill="#1a233d" text-anchor="middle">Everything we build is <tspan font-weight="800">flow-level</tspan>: Humanize, KDA, QDA, HOA, HPA</text>
+</svg>
