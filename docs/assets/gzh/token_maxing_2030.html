@@ -306,7 +306,7 @@
 <p>第一条路，正是第四个「一」：一百万个容器。往后研发最大的瓶颈，就是怎么给百万个 agent 提供足够多隔离、便宜、可信的干活环境。业内已经探出了不少路径：</p>
 
 <ul>
-  <li><b>KDA</b> [2]（我们的 kernel 智能体）：每个 agent 配一个离线隔离的纯 CPU 容器，评判程序彻底分家，GPU 任务放进用完即弃的容器里独占运行；</li>
+  <li><b>KDA</b> [2]（Kernel Design Agents）：每个 agent 配一个离线隔离的纯 CPU 容器，评判程序彻底分家，GPU 任务放进用完即弃的容器里独占运行；</li>
   <li><b>KCoral</b> [8]（CMU / MLC）：agent 通过一个 HTTP 基准服务共享 GPU 池，既保证独占计时，又各自拥有私有可写的工作区；</li>
   <li><b>CogAnchor</b> [9]（Humanize2）：agent 就放在本地跑，靠一个 seccomp + ptrace 监督器，把它的系统调用原样重放到目标机器上；</li>
   <li><b>HFA</b> [10]（Humanize Formalization Agents）：将 coding agent 与 TLA+、Z3、Dafny 等形式化验证工具结合，以生成与审查分离的工作流自动建模、抓反例并转为回归测试；仅靠一台普通 CPU 机器跑了 15 天，就在 TensorRT-LLM、SGLang、FoundationDB、cuDF Spark、MLX 等 11 个主流开源项目里揪出真实并发与内存安全 bug，提交了 27 个上游 PR；</li>
