@@ -22,7 +22,7 @@
 <text x="387.0" y="213.0" font-size="20" font-weight="900" fill="#76b900" text-anchor="middle">×</text>
 <rect x="396" y="122" width="104" height="168" rx="10" fill="#26314f" stroke="#3a4668" stroke-width="1"/>
 <text x="448.0" y="180" font-size="38" font-weight="900" fill="#76b900" text-anchor="middle">1M</text>
-<text x="448.0" y="208" font-size="17" font-weight="800" fill="#fff" text-anchor="middle">Dockers</text>
+<text x="448.0" y="208" font-size="17" font-weight="800" fill="#fff" text-anchor="middle">Envs</text>
 <line x1="414" x2="482" y1="224" y2="224" stroke="#3a4668" stroke-width="1"/>
 <text x="448.0" y="256" font-size="12" fill="#9aa3b5" text-anchor="middle">Where they act</text>
 <text x="509.0" y="213.0" font-size="20" font-weight="900" fill="#76b900" text-anchor="middle">×</text>
